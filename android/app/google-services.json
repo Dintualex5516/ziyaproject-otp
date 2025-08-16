@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "625292378529",
+    "project_id": "ziya-main-project",
+    "storage_bucket": "ziya-main-project.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:625292378529:android:ef8c09ec03b92dedf90be0",
+        "android_client_info": {
+          "package_name": "com.example.ziyaproject"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAn657UAiGpYWGWkYKx2HVgcgVkgqmoDfM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
